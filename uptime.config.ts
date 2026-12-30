@@ -35,7 +35,7 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       timeout: 10000,
       responseKeyword: 'Gospel Help',
-      checkWindow: { start: '09:00', end: '22:00', timeZone: 'America/Denver' },
+      checkWindow: { start: '09:00', end: '23:00', timeZone: 'America/Denver' },
     },
     {
       id: 'gospel-help-api',
@@ -47,7 +47,7 @@ const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       timeout: 10000,
       responseKeyword: 'Online!',
-      checkWindow: { start: '09:00', end: '22:00', timeZone: 'America/Denver' },
+      checkWindow: { start: '09:00', end: '23:00', timeZone: 'America/Denver' },
     },
   ],
   notification: {},
